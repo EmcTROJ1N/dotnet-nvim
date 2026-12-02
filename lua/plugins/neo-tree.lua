@@ -36,8 +36,6 @@ return {
       },
     })
 
-    vim.keymap.set("n", "<leader>e", ":Neotree toggle<CR>")
-    vim.keymap.set("n", "<leader>E", ":Neotree reveal<CR>")
 
     vim.api.nvim_create_autocmd("CursorMoved", {
       callback = function()

@@ -84,4 +84,3 @@ end
 vim.keymap.set("n", "<Tab>",   function() cycle_buf(1)  end, { desc = "Next buffer" })
 vim.keymap.set("n", "<S-Tab>", function() cycle_buf(-1) end, { desc = "Prev buffer" })
 
-vim.keymap.set("n", "<leader>x", function() smart_close(false) end, { desc = "Close buffer" })
