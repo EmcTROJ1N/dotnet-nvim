@@ -19,11 +19,12 @@ A modular Neovim configuration for .NET / C# development. Supporting files: `ins
 │   │   ├── diagnostics.lua   ← vim.diagnostic.config + highlights + :Keys command
 │   │   ├── logger.lua        ← intercepts vim.notify + LSP errors → file log; :Log/:LogLsp/:LogClear
 │   │   └── autocmds.lua      ← autosave
-│   └── plugins/              ← 20 files, one plugin = one file
+│   └── plugins/              ← 21 files, one plugin = one file (code-action.lua holds two)
 │       ├── alpha.lua
 │       ├── autopairs.lua
 │       ├── bufferline.lua    ← mini.tabline with neo-tree offset
 │       ├── cmp.lua
+│       ├── code-action.lua   ← tiny-code-action + nvim-lightbulb, Alt+Enter
 │       ├── colorizer.lua
 │       ├── comment.lua
 │       ├── diffview.lua
@@ -72,6 +73,8 @@ local p = require("core.platform")
 **Plugin manager:** lazy.nvim. Each file in `lua/plugins/` returns a plugin spec. Plugin config lives in `config = function() ... end`.
 
 **LSP setup uses the new mason-lspconfig API** (`automatic_enable = true`, no `setup_handlers`). Capabilities are set globally via `vim.lsp.config("*", {...})` before mason-lspconfig loads.
+
+**tiny-code-action OmniSharp workaround** (`lua/plugins/code-action.lua`) — OmniSharp registers `codeAction/resolve` per document, and the plugin checks support without a bufnr, so inside the Telescope prompt it sees no support and applies empty actions. The config overrides `support_resolve` / `apply_action` to pass the source buffer. Keep it until fixed upstream.
 
 **OmniSharp semantic tokens are disabled** — OmniSharp crashes with `ArgumentOutOfRangeException` on `textDocument/semanticTokens/range` requests, which caused nvim to freeze. Treesitter handles syntax highlighting instead.
 

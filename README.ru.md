@@ -43,6 +43,7 @@ bash ~/.config/nvim/install.sh
 | `toggleterm.nvim` | Терминал, Run configs, EF Core |
 | `neogit` + `diffview.nvim` + `gitsigns.nvim` | Git-интеграция |
 | `trouble.nvim` | Панель диагностики |
+| `tiny-code-action.nvim` + `nvim-lightbulb` | Быстрые исправления по `Alt+Enter` с превью, 💡 в gutter |
 | `todo-comments.nvim` | Подсветка TODO/FIXME |
 | `which-key.nvim` | Подсказки хоткеев |
 | `alpha-nvim` | Дашборд / экран приветствия |

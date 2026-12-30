@@ -43,6 +43,7 @@ After installation set your terminal font to **JetBrainsMono Nerd Font**, open `
 | `toggleterm.nvim` | Terminal, Run configs, EF Core |
 | `neogit` + `diffview.nvim` + `gitsigns.nvim` | Git integration |
 | `trouble.nvim` | Diagnostics panel |
+| `tiny-code-action.nvim` + `nvim-lightbulb` | Quick fixes on `Alt+Enter` with diff preview, 💡 in gutter |
 | `todo-comments.nvim` | TODO/FIXME highlights |
 | `which-key.nvim` | Keybinding hints |
 | `alpha-nvim` | Dashboard / welcome screen |
