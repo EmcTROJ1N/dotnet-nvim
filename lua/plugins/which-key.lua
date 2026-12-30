@@ -77,6 +77,7 @@ return {
 
       { "<leader>l",   group = "LSP / Logs" },
       { "<leader>rn",  desc = "Rename symbol" },
+      { "<leader>ca",  desc = "Code actions / quick fix (Alt+Enter)" },
       { "<leader>ll",  function() vim.cmd("Log") end,    desc = "Open debug log" },
       { "<leader>lL",  function() vim.cmd("LogLsp") end, desc = "Open LSP log" },
       { "<leader>lc",  function() vim.cmd("LogClear") end, desc = "Clear debug log" },
